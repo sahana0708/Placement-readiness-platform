@@ -1,0 +1,41 @@
+:root {
+  --color-bg: #F7F6F3;
+  --color-text: #111111;
+  --color-accent: #8B0000;
+  --color-success: #3F6F4A;
+  --color-warning: #B07900;
+  --color-border: #D9D7D2;
+  --color-surface: #FFFFFF;
+
+  --font-serif: Georgia, 'Times New Roman', Times, serif;
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --text-size-body: 16px;
+  --text-size-sm: 14px;
+  --text-size-lg: 18px;
+  --text-size-xl: 28px;
+  --text-size-2xl: 36px;
+  --line-height-body: 1.7;
+  --line-height-heading: 1.2;
+  --text-max-width: 720px;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+
+  --radius: 6px;
+  --radius-sm: 4px;
+  --transition-fast: 150ms ease-in-out;
+  --transition-med: 180ms ease-in-out;
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --text-size-body: 17px;
+    --text-size-lg: 19px;
+    --text-size-xl: 30px;
+    --text-size-2xl: 38px;
+  }
+}

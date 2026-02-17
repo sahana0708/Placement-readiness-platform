@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KodNest Premium Build System — Design System</title>
+    <meta name="description" content="KodNest Premium Build System — a calm, intentional, coherent design system for premium SaaS." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="./design-system/base.css" />
+    <link rel="stylesheet" href="./design-system/components.css" />
+  </head>
+  <body>
+    <header class="top-bar container">
+      <div class="left">KodNest Premium Build System</div>
+      <div class="center text-small">Step 1 / 4</div>
+      <div class="right">
+        <span class="badge neutral" id="status-badge">Not Started</span>
+      </div>
+    </header>
+
+    <section class="context-header container">
+      <h1>Premium, Calm, Coherent</h1>
+      <p class="prose">A serious B2C design system for building confident product surfaces with disciplined color, typography, and spacing. No noise. No drift.</p>
+    </section>
+
+    <main class="main-area container">
+      <section class="primary stack-3">
+        <div class="card">
+          <h3>Buttons</h3>
+          <div class="row">
+            <button class="btn btn-primary">Primary Action</button>
+            <button class="btn btn-secondary">Secondary Action</button>
+            <span class="badge success">Success</span>
+            <span class="badge warning">Warning</span>
+            <span class="badge shipped">Shipped</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Inputs</h3>
+          <div class="grid-2">
+            <div>
+              <label class="text-small" for="name">Name</label>
+              <input id="name" class="input" placeholder="Enter your name" />
+            </div>
+            <div>
+              <label class="text-small" for="email">Email</label>
+              <input id="email" type="email" class="input" placeholder="name@company.com" />
+            </div>
+            <div style="grid-column: 1 / -1;">
+              <label class="text-small" for="message">Message</label>
+              <textarea id="message" class="textarea" placeholder="Write your message"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Empty & Error States</h3>
+          <div class="grid-2">
+            <div class="empty-state">
+              <strong>Nothing here yet.</strong>
+              <p class="text-small">Add your first item or use the action on the right to start.</p>
+            </div>
+            <div class="error-state">
+              <strong>We couldn’t complete this step.</strong>
+              <p class="text-small">Check your network connection and try again. If it persists, contact support and include your last action.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="secondary">
+        <div class="panel">
+          <div class="card">
+            <h3>Step Explanation</h3>
+            <p class="text-small">Short description of what this step accomplishes. Keep it direct and focused.</p>
+          </div>
+
+          <div class="card">
+            <h3>Prompt</h3>
+            <textarea id="prompt" class="textarea" aria-label="Prompt to copy">Build a calm, confident UI that follows KodNest spacing and colors.</textarea>
+            <div class="button-row" style="margin-top: var(--space-2);">
+              <button class="btn btn-secondary" data-copy="#prompt">Copy</button>
+              <button class="btn btn-secondary">Build in Lovable</button>
+              <button class="btn btn-secondary">It Worked</button>
+              <button class="btn btn-secondary">Error</button>
+              <button class="btn btn-secondary">Add Screenshot</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="proof-footer">
+      <div class="container proof-grid">
+        <div class="proof-item">
+          <label>
+            <input type="checkbox" id="ui-built" />
+            <span>UI Built</span>
+          </label>
+          <input type="text" id="ui-built-proof" placeholder="Paste screenshot link or note" />
+        </div>
+        <div class="proof-item">
+          <label>
+            <input type="checkbox" id="logic-working" />
+            <span>Logic Working</span>
+          </label>
+          <input type="text" id="logic-working-proof" placeholder="Paste test link or note" />
+        </div>
+        <div class="proof-item">
+          <label>
+            <input type="checkbox" id="test-passed" />
+            <span>Test Passed</span>
+          </label>
+          <input type="text" id="test-passed-proof" placeholder="Paste CI link or note" />
+        </div>
+        <div class="proof-item">
+          <label>
+            <input type="checkbox" id="deployed" />
+            <span>Deployed</span>
+          </label>
+          <input type="text" id="deployed-proof" placeholder="Paste deploy URL or note" />
+        </div>
+      </div>
+    </footer>
+
+    <script src="./design-system/components.js"></script>
+  </body>
+  </html>
